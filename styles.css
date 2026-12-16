@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'Morrison-Regular';
-  src: url('fonts/Morrison-Regular.eot');
-  src: url('fonts/Morrison-Regular.eot?#iefix') format('embedded-opentype'),
-       url('fonts/Morrison-Regular.woff2') format('woff2'),
-       url('fonts/Morrison-Regular.woff') format('woff'),
-       url('fonts/Morrison-Regular.ttf') format('truetype'),
-       url('fonts/Morrison-Regular.otf') format('opentype'),
-       url('fonts/Morrison-Regular.svg#Morrison-Regular') format('svg');
+  src: url('/fonts/Morrison-Regular.eot');
+  src: url('/fonts/Morrison-Regular.eot?#iefix') format('embedded-opentype'),
+       url('/fonts/Morrison-Regular.woff2') format('woff2'),
+       url('/fonts/Morrison-Regular.woff') format('woff'),
+       url('/fonts/Morrison-Regular.ttf') format('truetype'),
+       url('/fonts/Morrison-Regular.otf') format('opentype'),
+       url('/fonts/Morrison-Regular.svg#Morrison-Regular') format('svg');
 }
